@@ -1,0 +1,27 @@
+"use client";
+
+import type { Property } from "@/data/properties";
+import { useLanguage } from "@/lib/i18n/LanguageContext";
+
+export function PropertyCard({ property }: { property: Property }) {
+  const { dictionary } = useLanguage();
+  const badgeLabel =
+    property.tipo === "terreno" ? dictionary.properties.filters.terreno : dictionary.properties.filters.casa;
+
+  return (
+    <article className="overflow-hidden rounded-lg border border-navy/10 bg-white shadow-sm">
+      <div className="flex h-40 items-center justify-center bg-navy/10 text-sm text-navy/50">
+        {dictionary.properties.placeholderImage}
+      </div>
+      <div className="p-4">
+        <span className="inline-block rounded bg-gold/20 px-2 py-1 text-xs font-semibold text-navy">
+          {badgeLabel}
+        </span>
+        <h3 className="mt-2 font-heading text-lg text-navy">{property.titulo}</h3>
+        <p className="text-sm text-navy/70">{property.ubicacion}</p>
+        <p className="mt-2 text-sm text-navy/70">{property.area}</p>
+        <p className="mt-2 text-lg font-semibold text-navy">{property.precio}</p>
+      </div>
+    </article>
+  );
+}
