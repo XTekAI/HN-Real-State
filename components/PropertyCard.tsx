@@ -6,7 +6,7 @@ import { useLanguage } from "@/lib/i18n/LanguageContext";
 export function PropertyCard({ property }: { property: Property }) {
   const { dictionary } = useLanguage();
   const badgeLabel =
-    property.tipo === "terreno" ? dictionary.properties.filters.terreno : dictionary.properties.filters.casa;
+    property.tipo === "terreno" ? dictionary.contact.interestOptions.terreno : dictionary.contact.interestOptions.casa;
 
   return (
     <article className="overflow-hidden rounded-lg border border-navy/10 bg-white shadow-sm">
