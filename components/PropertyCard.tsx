@@ -33,7 +33,7 @@ export function PropertyCard({ property }: { property: Property }) {
         <h3 className="mt-2 font-heading text-lg text-navy">{property.titulo}</h3>
         <p className="text-sm text-navy/70">{property.ubicacion}</p>
         <p className="mt-2 text-sm text-navy/70">{property.area}</p>
-        <p className="mt-2 text-lg font-semibold text-navy">{property.precio}</p>
+        <p className="mt-2 text-lg font-semibold text-navy">{dictionary.properties.priceOnRequest}</p>
       </div>
     </article>
   );

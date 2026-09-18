@@ -37,6 +37,7 @@ export const dictionaries = {
       title: "Propiedades disponibles",
       filters: { all: "Todos", terreno: "Terrenos", casa: "Casas" },
       placeholderImage: "Foto disponible pronto",
+      priceOnRequest: "Precio a consultar",
     },
     howItWorks: {
       title: "Cómo funciona",
@@ -139,6 +140,7 @@ export const dictionaries = {
       title: "Available properties",
       filters: { all: "All", terreno: "Land", casa: "Houses" },
       placeholderImage: "Photo coming soon",
+      priceOnRequest: "Price upon request",
     },
     howItWorks: {
       title: "How it works",
